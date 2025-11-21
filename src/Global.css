@@ -1,0 +1,39 @@
+/* Apply box-sizing: border-box globally */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  font-family: "Poppins";
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+
+
+/* Custom thin scrollbar */
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #6B46C1 transparent; /* thumb purple, track transparent */
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #6B46C1; /* purple thumb */
+  border-radius: 3px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+
+@media (min-width: 768px) {
+  .chat-input-bar-desktop {
+    position: sticky;
+    bottom: 0;
+  }
+}
